@@ -1,0 +1,226 @@
+HOODRAT TOOLZ — READ ME
+=======================
+by HoodRat Productions · version 1.0.0
+
+HoodRat Toolz is an all-in-one toolkit for FiveM and GTA V Story Mode
+vehicles. It has 40 tools in one window: merge and pack car resources,
+fix clashing IDs, rename models, tune handling, edit textures, look at cars
+in 3D, convert between FiveM and Singleplayer, swap engine sounds, and more.
+
+
+-------------------------------------------------------------------------
+1. GETTING STARTED
+-------------------------------------------------------------------------
+
+  1. Double-click "HoodRat Toolz.exe". Nothing needs installing.
+  2. The HoodRat splash shows for a moment, then the Home dashboard opens.
+  3. (Recommended) Click Settings at the bottom left and set:
+       - GTA V folder ........ where GTA V is installed. You need this for
+                               the 1-Click Installer and the Story Mode tools.
+       - Sound library ....... a folder of engine sound resources (optional).
+       - Branding ............ your author name, description and icon for
+                               the .oiv installers you build (optional).
+     Crash Fix, Unlock YFT, Tint Fix, Seat Editor and Wheel Swap also need
+     CodeWalker; see section 5.
+  4. Pick a tool and go.
+
+  Windows may show "Windows protected your PC" the first time, because the
+  exe isn't signed. Click "More info" and then "Run anyway".
+
+
+-------------------------------------------------------------------------
+2. FINDING YOUR WAY AROUND
+-------------------------------------------------------------------------
+
+  Top bar
+    - HOOD RAT logo .... click it to go back to Home.
+    - Search tools ..... type any word (for example "sound", "rename" or
+                         "ytd") to find a tool quickly.
+
+  Left sidebar
+    - Home ........ welcome banner, recent files and every tool as a card.
+    - Utilities, Textures, Convert, Community, Sound ... the 5 categories.
+    - Help ........ troubleshooter and quick answers.
+    - Settings .... folders, branding, backups and updates.
+
+  Every tool page works the same way
+    - The top shows what the tool does and its steps (1 → 2 → 3).
+    - Pick a file or folder with the Browse button, type or paste a path,
+      or DRAG AND DROP files straight onto the window.
+    - Press the red action button (Merge, Build, Fix, Save...).
+    - The log at the bottom shows what happened, step by step.
+    - "Recent" on Home remembers the last files and folders you used.
+    - Merged, packed and converted results go where you choose under
+      Output (by default Documents\HoodRat Output).
+
+  The same instructions are inside the program: Help → How to use
+  HoodRat Toolz → Open the Read Me.
+
+
+-------------------------------------------------------------------------
+3. SAFETY: BACKUPS AND UNDO
+-------------------------------------------------------------------------
+
+  - Before a tool changes a file, it saves a copy of the original next to it
+    as "<file>.bak". You can switch this off in Settings, but we don't
+    recommend it.
+  - Made a mistake? Open Utilities → Undo / Restore, pick the folder,
+    then restore one file or all of them.
+  - Always work on a COPY of your cars or server resources, never the only
+    copy, and never the real GTA V game archives.
+
+
+-------------------------------------------------------------------------
+4. THE TOOLS AND HOW TO USE THEM
+-------------------------------------------------------------------------
+
+UTILITIES
+  3D Viewer ........... Open a .yft / .ydr or a car folder. Drag to turn,
+                        scroll to zoom. Shows parts, detail levels (LODs)
+                        and triangle counts.
+  Renders ............. Open the car → pick scene, paint and angle →
+                        Render. Saves a clean promo image (PNG).
+  RPF Explorer ........ Open or drop an .rpf → double-click into folders
+                        and nested .rpf files → Extract, Add or Remove →
+                        Save. Mod and DLC archives only; the game's own
+                        encrypted archives can't be opened.
+  Resource Merger ..... Add or drop 2+ car folders → Check conflicts →
+                        name the pack and pick where it goes → Merge.
+                        Fix any duplicate spawn or modkit names first.
+  Car Packer .......... Add car folders → pick one pack, a number of packs
+                        or a size cap → Build. Then put the result in your
+                        server's resources folder and add "ensure <name>"
+                        to server.cfg.
+  Spawn Viewer ........ Pick a car or pack → choose vMenu, qb-core, ESX or
+                        ox → Copy or Save. The spawn name is the modelName
+                        in vehicles.meta.
+  Poly Size Check ..... Pick a car, pack or .rpf → read the list. Red rows
+                        are over 16 MB and may cause streaming problems.
+  Poly Optimizer ...... Pick a .yft or folder → choose how much detail to
+                        keep → Optimize. UVs, paint and rigging are kept.
+  Debadge ............. Open the car → click badges and lettering in 3D →
+                        Remove → Save.
+  Wheel Swap (beta) ... Pick the car → pick the donor car's .yft → Swap.
+                        Needs CodeWalker.
+  Seat Editor ......... Pick the car → choose 4, 6 or 8 seats → Apply.
+                        Needs CodeWalker.
+  Undo / Restore ...... Pick the folder → Restore one file or all of them.
+  Unlock YFT .......... Pick a locked model → Unlock. Needs CodeWalker.
+  Crash Fix ........... Car crashes the game when it spawns? Pick the car
+                        or .yft → Rebuild. Needs CodeWalker.
+  Bulletproof ......... Pick the car folder → tick glass and/or body →
+                        Apply.
+  Tint Fix (beta) ..... Pick the car or .yft → Fix. Stops window tint from
+                        darkening the lights. Needs CodeWalker.
+  Batch Rename ........ Pick the folder and scan → type the new model
+                        names → Apply. Renames the files and every mention
+                        inside the metas.
+  ID Conflict Fixer ... Pick your resources folder, a pack or one car →
+                        Scan → Fix. Renumbers clashing modkit, siren and
+                        light IDs. Run it again whenever you add cars.
+  Handling Editor ..... Open handling.meta → pick the car → move the
+                        sliders or start from a preset → Save. Hover any
+                        field to see what it does. Small changes go a long
+                        way.
+  Vehicle Flags ....... Open vehicles.meta → pick the car → tick features
+                        (neons, hydraulics, bulletproof glass...) → Save.
+
+TEXTURES
+  Texture Tools ....... Add images (PNG, JPG, BMP, TGA, WebP) → pick size,
+                        format and mode → Run. Sizes like 512, 1024 and
+                        2048 work best in game.
+  Bump & Spec Maker ... Open a texture → set the strength → Save the maps.
+  Texture Optimizer ... Pick a .ytd or a pack → choose a size cap →
+                        Optimize. Big VRAM savings.
+  YDR → YTD Textures .. Pick a .ydr (or .yft) → Extract. Pulls the textures
+                        stored inside a model out into a .ytd plus images.
+  Missing Textures .... Pick the car → read the list → fix names or add
+                        images.
+  Texture Studio (beta) Open a .ytd → pick a texture → preview, export,
+                        replace, recolour, rename or remove → Save. You can
+                        also build a new .ytd from images.
+  Livery Creator (beta) Open the car → click the body panels in 3D →
+                        export the paint template → paint it in your image
+                        editor → drop your PNG to preview it on the car →
+                        add it.
+
+CONVERT
+  1-Click Installer ... Set your GTA V folder → drop a dlc.rpf or .oiv →
+                        Play. Turn a car off or uninstall it from the list
+                        any time.
+  FiveM → SP DLC ...... Add one or more FiveM cars → name the DLC
+                        (lowercase letters, numbers and _ only) → Convert.
+                        You can also build an .oiv or install it straight
+                        into the game.
+  SP DLC → FiveM ...... Pick a dlc.rpf, .oiv or folder → Convert → add
+                        "ensure <name>" to server.cfg.
+  DLC.rpf → OIV ....... Pick the dlc.rpf → check the name → Build. You get
+                        an installer and a matching uninstaller for OpenIV.
+                        Your author name, description and icon from
+                        Settings → Branding go into the package.
+
+COMMUNITY
+  Scenes, Tunes, Engine Sounds, Props, Textures. These are an offline
+  library of shared files. Make your own, save them as a file, share them
+  and import other people's. Each one opens in the matching tool (Renders,
+  Handling Editor, Sound Swapper, 3D Viewer, Texture Studio).
+
+SOUND
+  FiveM Sound → SP .... Pick the FiveM sound resource → Convert → install
+                        the DLC with the 1-Click Installer.
+  SP Sound → FiveM .... Pick the SP sound DLC → Convert.
+  Sound Swapper ....... Pick the car folder → pick a sound (or type an
+                        addon sound name) → Apply. The sound must exist in
+                        the game or in a sound resource you run.
+  Sound Scanner ....... Pick a resource → read the list of audio (.awc)
+                        names. Two resources using the same name will
+                        clash, so rename one.
+
+
+-------------------------------------------------------------------------
+5. CODEWALKER (FOR 5 TOOLS)
+-------------------------------------------------------------------------
+
+  Crash Fix, Unlock YFT, Tint Fix, Seat Editor and Wheel Swap rebuild
+  models using CodeWalker, a free GTA V modding program that doesn't come
+  with HoodRat Toolz.
+
+  1. Download CodeWalker and unzip it somewhere, for example C:\CodeWalker.
+  2. Open one of those 5 tools and set "CodeWalker folder" to the folder
+     that holds CodeWalker.Core.dll. It's remembered for all 5 tools.
+  If CodeWalker is already on your computer, HoodRat Toolz tries to find it
+  for you. A green tick means it's ready; an amber warning means it still
+  needs the folder.
+
+
+-------------------------------------------------------------------------
+6. PROBLEMS?
+-------------------------------------------------------------------------
+
+  - Open Help in the sidebar. The Troubleshooter walks you through common
+    problems and Quick answers covers the usual questions.
+  - Car invisible or crashing in game: run Crash Fix, then Poly Size Check
+    (too heavy?) and Missing Textures.
+  - Two cars break each other: run ID Conflict Fixer, Sound Scanner, and
+    check Spawn Viewer for duplicate names.
+  - Something went wrong after an edit: use Undo / Restore.
+  - Logs: the program keeps a log file at
+        %LOCALAPPDATA%\HoodRatToolz\logs\hoodrat.log
+    Settings → Folders → "Open logs" takes you there. Send that file when you ask for help.
+  - Your settings are saved at
+        %LOCALAPPDATA%\HoodRatToolz\hoodrat_settings.json
+    Delete it to reset HoodRat Toolz to how it was when you first opened it.
+
+
+-------------------------------------------------------------------------
+7. GOOD TO KNOW
+-------------------------------------------------------------------------
+
+  - Works on Windows 10 and 11 (64-bit). It needs no internet connection.
+  - Nothing is uploaded anywhere. Every tool works on your own files.
+  - The tools haven't been tested inside the game. Always test a changed
+    car on a test server or in Story Mode before you ship it.
+  - GTA V and FiveM belong to their owners. HoodRat Toolz is a fan-made
+    modding tool and isn't linked to them.
+
+  © HoodRat Productions
